@@ -1,0 +1,11 @@
+{
+  "id": "nikul.gd-elimination-analyzer",
+  "name": "GD Elimination Analyzer",
+  "version": "1.0.0",
+  "developer": "nikul",
+  "description": "Logs elimination events (x-position, game mode, attempt) for analytics.",
+  "geode": ">=3.0.0",
+  "gd": {
+    "win": ">=2.206"
+  }
+}
